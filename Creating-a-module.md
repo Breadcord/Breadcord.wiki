@@ -1,5 +1,3 @@
-# Creating a module
-
 To start developing your own module, you first need to create the required files inside your `modules/` directory. These files are as follows:
 
 ```
