@@ -3,5 +3,5 @@
 ### [[Home]]
 
 ### Module Development
-**[[Creating a module]]**  
+#### [[Creating a module]]
 **[[Manifest]]**
