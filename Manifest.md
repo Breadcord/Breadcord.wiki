@@ -1,4 +1,3 @@
-# Manifest
 The module manifest (`manifest.toml`) contains metadata which describes your module, and provides information to Breadcord. It is a [TOML document](https://toml.io/) located in the root directory of your module.
 
 A valid module manifest must contain a `manifest_version` key which helps Breadcord identify your module. Currently, this should be set to a value of `1`. This is followed by a number of [module fields](#fields) under the `[module]` table.
