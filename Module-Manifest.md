@@ -83,7 +83,7 @@ A list of requirements to be automatically installed using [`pip`](https://pip.p
 ### `permissions`
 A list of guild permissions the module requires to function. These will be shown to the user upon installation.
 
-**Type:** List of strings as enumerated by the attributes of [discord.Permissions](https://discordpy.readthedocs.io/en/latest/api.html#discord.Permissions)  
+**Type:** List of strings as enumerated by [discord.Permissions](https://discordpy.readthedocs.io/en/latest/api.html#discord.Permissions)  
 **Example:** `["read_messages", "send_messages"]`
 
 ---
