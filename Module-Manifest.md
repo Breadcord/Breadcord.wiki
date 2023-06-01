@@ -8,7 +8,7 @@ manifest_version = 1
 
 [module]
 name = "Example Module"
-id = "examplemodule"
+id = "example_module"
 description = "This is an example of a Breadcord module manifest."
 version = "0.1.0"
 license = "GNU GPLv3"
@@ -42,7 +42,7 @@ A unique identifier for your module, which will be used to identify and select i
 
 **Type:** String (lowercase letters and underscores only)  
 **Length:** 1-32 characters (inclusive)  
-**Examples:** `"examplemodule"`, `"my_special_module"`
+**Examples:** `"example_module"`, `"my_special_module"`
 
 ### `description`
 Human-readable text describing the module.
