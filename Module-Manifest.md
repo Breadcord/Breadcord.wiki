@@ -40,7 +40,7 @@ A unique identifier for your module, which will be used to identify and select i
 | ⚠️ Before choosing an ID, please make sure it's not already in use by another published module! |
 | --- |
 
-**Type:** String (lowercase letters and underscores only)  
+**Type:** String (lowercase letters a-z and underscores only)  
 **Length:** 1-32 characters (inclusive)  
 **Examples:** `"example_module"`, `"my_special_module"`
 
